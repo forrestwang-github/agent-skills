@@ -20,7 +20,13 @@
       <td>通过对话校验、安装、更新和发布个人 Skill。</td>
     </tr>
     <tr>
-      <td rowspan="2">工作（work）</td>
+      <td rowspan="3">工作（work）</td>
+      <td><a href="skills/work/ai-scene-miner/"><code>ai-scene-miner</code></a></td>
+      <td>未正式发布</td>
+      <td><a href="skills/work/ai-scene-miner/">查看 main</a></td>
+      <td>AI 场景挖掘顾问 v2.1。通过自适应访谈（目标明确的 8~12 分钟，典型 ≤20 分钟，全程硬上限 30 分钟），帮刚拿到 AI 席位的职场人锁定第一个「今天就能动手干」的 AI 提效点，在本会话直接做出专属工具（技能skill），当场演示，并强制留下一张脱离会话也能用的「使用卡片」。含合规自检闸门（每轮发出前扫描违规）、规格集充分度检查（齐了就地出蓝图不绕路）、场景红线十类反幻觉探针。当用户说「帮我挖掘 AI 场景」「不知道 AI 能帮我做什么」「我的工作怎么用 AI」「AI 场景挖掘」「我拿到席位怎么用」，或点名要用本技能时触发。</td>
+    </tr>
+    <tr>
       <td><a href="skills/work/aliyun-bill-analysis-skill/"><code>aliyun-bill-analysis-skill</code></a></td>
       <td><a href="https://github.com/forrestwang-github/agent-skills/releases/tag/aliyun-bill-analysis-skill-v1.0.0"><code>v1.0.0</code></a></td>
       <td><a href="https://github.com/forrestwang-github/agent-skills/tree/aliyun-bill-analysis-skill-v1.0.0/skills/work/aliyun-bill-analysis-skill">固定版本</a></td>
